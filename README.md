@@ -118,7 +118,7 @@ Public GitHub data, updated daily. Outside-account work can include organization
 <!-- QUOTE_SECTION:START -->
 ## Thoughts
 
-> "Anything added dilutes everything else."
+> "Favor focus over features."
 <!-- QUOTE_SECTION:END -->
 
 ## Recently working on
