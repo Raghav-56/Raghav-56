@@ -129,11 +129,10 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Pushed [Use quota utilities for storage limits](https://github.com/Raghav-56/laptopctl/commit/49c3ff6cc4f0cb16fab7b3de9240a19d5543eb83) · Nov 3, 2026
-- **[Raghav-56/CLIProxyAPI](https://github.com/Raghav-56/CLIProxyAPI)** · Pushed [feat(ops): add guarded Oh-My-CPA sidecar deployment](https://github.com/Raghav-56/CLIProxyAPI/commit/111b8f5c64a82edb67cd5ae2893fa97ed2db4a62) · Nov 3, 2026
-- **[priyanshwho/SADS](https://github.com/priyanshwho/SADS)** · Pushed [Fix: restore assignment formatting and clean PDF metadata](https://github.com/priyanshwho/SADS/commit/10e84b2effd7c171481732ea6d6603dff27049be) · Oct 28, 2026
-- **[Raghav-56/loom-interiors](https://github.com/Raghav-56/loom-interiors)** · Pushed [Refine studio design and connect selections to consultation briefs](https://github.com/Raghav-56/loom-interiors/commit/91b5fbe3e2fe2f91b55dd60cba5e759b89ddc24f) · Oct 14, 2026
-- **[Coxswains-Steer/steerability](https://github.com/Coxswains-Steer/steerability)** · Pushed [Fix head\_dim reads on configs that declare it per layer (Gemma 4) (#37)](https://github.com/Coxswains-Steer/steerability/commit/4459fce2cf8737cf6e0811a33f4d5b01f0e4dcc6) · Oct 12, 2026
+- **[Raghav-56/t3code](https://github.com/Raghav-56/t3code)** · Pushed [fix(codex): crash errors keep the Rust failure line instead of the RUST\_BACKTRACE note (#44239)](https://github.com/Raghav-56/t3code/commit/c92d75e4867add69ded93ca37616a731d907669c) · Nov 27, 2026
+- **[tanujramchandani/DocuMind-AI](https://github.com/tanujramchandani/DocuMind-AI)** · Merged [Bootstrap setup tools and guide API key configuration](https://github.com/tanujramchandani/DocuMind-AI/pull/3) · Nov 25, 2026
+- **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Pushed [Support configured display managers and user KRdp](https://github.com/Raghav-56/laptopctl/commit/1ab285f48e9fea88baac8b17137b9fc0e8e63d25) · Nov 8, 2026
+- **[Raghav-56/rainmeter-widgets](https://github.com/Raghav-56/rainmeter-widgets)** · Pushed [fix: use current Lua test runtime](https://github.com/Raghav-56/rainmeter-widgets/commit/0509088b8fcefcf38ed81337b399d4e32e6d2a80) · Nov 6, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
