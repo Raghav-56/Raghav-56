@@ -83,10 +83,10 @@ Having worked on AI projects, I naturally got interested in managing compute and
 <!-- PROJECTS_SECTION:START -->
 ## 🌟 Featured Projects
 
-- [lesson-studio-template](https://github.com/Raghav-56/lesson-studio-template): Bare-bones starter for generated Lesson Studio lessons
 - [learning-and-writing-skills](https://github.com/Raghav-56/learning-and-writing-skills): Agent skills for studying, GATE practice, and editing prose
 - [PCIT751_Digital_Signal_Processing_Lab](https://github.com/Raghav-56/PCIT751_Digital_Signal_Processing_Lab): Active repository by Raghav Gupta
 - [Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz): My blogs ported to quartz for easy and managed publishing
+- [laptopctl](https://github.com/Raghav-56/laptopctl): Linux laptop status and control utility
 <!-- PROJECTS_SECTION:END -->
 
 <!-- PROFILE_CARDS:START -->
