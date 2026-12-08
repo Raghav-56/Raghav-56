@@ -129,10 +129,10 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
+- **[Raghav-56/CLIProxyAPI](https://github.com/Raghav-56/CLIProxyAPI)** · Merged [chore(upstream): merge v8.1.18 into custom](https://github.com/Raghav-56/CLIProxyAPI/pull/5) · Dec 8, 2026
 - **[Raghav-56/t3code](https://github.com/Raghav-56/t3code)** · Pushed [fix(codex): crash errors keep the Rust failure line instead of the RUST\_BACKTRACE note (#44239)](https://github.com/Raghav-56/t3code/commit/c92d75e4867add69ded93ca37616a731d907669c) · Nov 27, 2026
 - **[tanujramchandani/DocuMind-AI](https://github.com/tanujramchandani/DocuMind-AI)** · Merged [Bootstrap setup tools and guide API key configuration](https://github.com/tanujramchandani/DocuMind-AI/pull/3) · Nov 25, 2026
 - **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Pushed [Support configured display managers and user KRdp](https://github.com/Raghav-56/laptopctl/commit/1ab285f48e9fea88baac8b17137b9fc0e8e63d25) · Nov 8, 2026
-- **[Raghav-56/rainmeter-widgets](https://github.com/Raghav-56/rainmeter-widgets)** · Pushed [fix: use current Lua test runtime](https://github.com/Raghav-56/rainmeter-widgets/commit/0509088b8fcefcf38ed81337b399d4e32e6d2a80) · Nov 6, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
