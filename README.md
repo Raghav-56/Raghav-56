@@ -129,10 +129,11 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/papertrail](https://github.com/Raghav-56/papertrail)** · Pushed [test: stop leaking temp files; drop unused wall-clock fixture (#2)](https://github.com/Raghav-56/papertrail/commit/fbf2aa380b7dcad643a727faac1bcefd8443cd51) · Dec 9, 2026
-- **[Raghav-56/CLIProxyAPI](https://github.com/Raghav-56/CLIProxyAPI)** · Pushed [test(config): use a well-formed bcrypt fixture in concurrent save test](https://github.com/Raghav-56/CLIProxyAPI/commit/400fc2546f70448149354098c444365251de8b82) · Dec 8, 2026
-- **[Raghav-56/t3code](https://github.com/Raghav-56/t3code)** · Pushed [fix(codex): crash errors keep the Rust failure line instead of the RUST\_BACKTRACE note (#44239)](https://github.com/Raghav-56/t3code/commit/c92d75e4867add69ded93ca37616a731d907669c) · Nov 27, 2026
-- **[tanujramchandani/DocuMind-AI](https://github.com/tanujramchandani/DocuMind-AI)** · Merged [Bootstrap setup tools and guide API key configuration](https://github.com/tanujramchandani/DocuMind-AI/pull/3) · Nov 25, 2026
+- **[Raghav-56/shipcheck](https://github.com/Raghav-56/shipcheck)** · Merged [Add AGENTS.md](https://github.com/Raghav-56/shipcheck/pull/1) · Dec 11, 2026
+- **[Raghav-56/RLM-agent](https://github.com/Raghav-56/RLM-agent)** · Opened PR [Add AGENTS.md](https://github.com/Raghav-56/RLM-agent/pull/15) · Dec 11, 2026
+- **[Raghav-56/flexoki-mcp-server](https://github.com/Raghav-56/flexoki-mcp-server)** · Opened PR [Add AGENTS.md](https://github.com/Raghav-56/flexoki-mcp-server/pull/17) · Dec 11, 2026
+- **[Raghav-56/loom-interiors](https://github.com/Raghav-56/loom-interiors)** · Opened PR [Add AGENTS.md](https://github.com/Raghav-56/loom-interiors/pull/3) · Dec 11, 2026
+- **[Raghav-56/opencode-fleet](https://github.com/Raghav-56/opencode-fleet)** · Opened PR [Add AGENTS.md](https://github.com/Raghav-56/opencode-fleet/pull/1) · Dec 11, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
