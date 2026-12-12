@@ -129,11 +129,11 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/shipcheck](https://github.com/Raghav-56/shipcheck)** · Merged [Add AGENTS.md](https://github.com/Raghav-56/shipcheck/pull/1) · Dec 11, 2026
-- **[Raghav-56/RLM-agent](https://github.com/Raghav-56/RLM-agent)** · Opened PR [Add AGENTS.md](https://github.com/Raghav-56/RLM-agent/pull/15) · Dec 11, 2026
-- **[Raghav-56/flexoki-mcp-server](https://github.com/Raghav-56/flexoki-mcp-server)** · Opened PR [Add AGENTS.md](https://github.com/Raghav-56/flexoki-mcp-server/pull/17) · Dec 11, 2026
-- **[Raghav-56/loom-interiors](https://github.com/Raghav-56/loom-interiors)** · Opened PR [Add AGENTS.md](https://github.com/Raghav-56/loom-interiors/pull/3) · Dec 11, 2026
-- **[Raghav-56/opencode-fleet](https://github.com/Raghav-56/opencode-fleet)** · Opened PR [Add AGENTS.md](https://github.com/Raghav-56/opencode-fleet/pull/1) · Dec 11, 2026
+- **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Pushed [docs: add AGENTS.md (#2)](https://github.com/Raghav-56/laptopctl/commit/d8672e06dd6a2666c3ceb43b180bdbd318747433) · Dec 11, 2026
+- **[Raghav-56/RLM-agent](https://github.com/Raghav-56/RLM-agent)** · Pushed [Describe .env loading without asserting precedence](https://github.com/Raghav-56/RLM-agent/commit/271f1193bccd752adde92d87937a0205d9aa02ac) · Dec 11, 2026
+- **[Raghav-56/shipcheck](https://github.com/Raghav-56/shipcheck)** · Pushed [Cover spawn failure, --version precedence and fixture wording](https://github.com/Raghav-56/shipcheck/commit/8654267cb23d6aeccecc35b11b8c1fed4f1a432d) · Dec 11, 2026
+- **[Raghav-56/quartz\_website](https://github.com/Raghav-56/quartz_website)** · Opened PR [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/quartz_website/pull/16) · Dec 12, 2026
+- **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Opened PR [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/Blogs-quartz/pull/17) · Dec 12, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
