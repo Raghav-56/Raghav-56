@@ -9,7 +9,7 @@ This repository uses GitHub Actions to keep sections of `README.md` updated.
   - Shows up to five repositories, with one recent push, pull request, issue, or release per repository. The profile repository is excluded. GitHub events cover at most the last 30 days.
   - API failures stop the update before the README is written.
 - `.github/workflows/update-featured-projects.yml`
-  - Refreshes featured repositories weekly using the GitHub API.
+  - Refreshes a hand-picked list of featured repositories weekly. Edit the `featured` list in the workflow to change which repos show and in what order. Each repo's GitHub description is used when it has one; otherwise the fallback text in the list. Private or archived repos are skipped.
 - `.github/workflows/update-profile-cards.yml`
   - Generates cards daily from the pinned revision of your fork, using the repository workflow token.
 - `.github/workflows/update-quote.yml`

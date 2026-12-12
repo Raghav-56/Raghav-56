@@ -24,15 +24,24 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          repos=$(curl -fsSL -H "Authorization: Bearer ${GITHUB_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/users/Raghav-56/repos?per_page=100")
-          echo "$repos" | jq -r '
-            map(select(.fork == false and .archived == false and .name != "Raghav-56"))
-            | sort_by(.pushed_at)
-            | reverse
-            | .[:4]
-            | .[]
-            | "- [\(.name)](\(.html_url)): \((.description // "Active repository by Raghav Gupta") | gsub("\\r|\\n"; " "))"
-          ' > projects-list.md
+          # Hand-picked list, in display order: "repo|fallback description".
+          # The repo's own GitHub description is used when it has one.
+          featured=(
+            "RLM-agent|Run LLMs in a Recursive Language Model (RLM) harness, from a CLI, FastAPI server or web UI"
+            "opencode-fleet|Run and coordinate a fleet of OpenCode agents from the command line"
+            "papertrail|Daily and monthly arXiv feeds for AI papers, ranked by keyword score and Hacker News signal"
+            "flexoki-mcp-server|MCP server that sets up the Flexoki color theme in React, Next.js, Vue and HTML projects"
+          )
+          : > projects-list.md
+          for entry in "${featured[@]}"; do
+            name="${entry%%|*}"
+            fallback="${entry#*|}"
+            repo=$(curl -fsSL -H "Authorization: Bearer ${GITHUB_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/Raghav-56/${name}")
+            echo "$repo" | jq -r --arg fallback "$fallback" '
+              select(.private == false and .archived == false)
+              | "- [\(.name)](\(.html_url)): \((.description // $fallback) | gsub("\\r|\\n"; " "))"
+            ' >> projects-list.md
+          done
 
           {
             echo "content<<EOF"

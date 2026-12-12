@@ -83,10 +83,10 @@ Having worked on AI projects, I naturally got interested in managing compute and
 <!-- PROJECTS_SECTION:START -->
 ## 🌟 Featured Projects
 
-- [learning-and-writing-skills](https://github.com/Raghav-56/learning-and-writing-skills): Agent skills for studying, GATE practice, and editing prose
-- [PCIT751_Digital_Signal_Processing_Lab](https://github.com/Raghav-56/PCIT751_Digital_Signal_Processing_Lab): Active repository by Raghav Gupta
-- [Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz): My blogs ported to quartz for easy and managed publishing
-- [laptopctl](https://github.com/Raghav-56/laptopctl): Linux laptop status and control utility
+- [RLM-agent](https://github.com/Raghav-56/RLM-agent): Run LLMs in a Recursive Language Model (RLM) harness, from a CLI, FastAPI server or web UI
+- [opencode-fleet](https://github.com/Raghav-56/opencode-fleet): Run and coordinate a fleet of OpenCode agents from the command line
+- [papertrail](https://github.com/Raghav-56/papertrail): Daily and monthly arXiv feeds for AI papers, ranked by keyword score and Hacker News signal
+- [flexoki-mcp-server](https://github.com/Raghav-56/flexoki-mcp-server): MCP server that sets up the Flexoki color theme in React, Next.js, Vue and HTML projects
 <!-- PROJECTS_SECTION:END -->
 
 <!-- PROFILE_CARDS:START -->
