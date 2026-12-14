@@ -129,11 +129,11 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Pushed [ram: match systemd 259's drop-in order; honour SYSTEMD\_IN\_CHROOT](https://github.com/Raghav-56/laptopctl/commit/8eb02c3dea4942fe4c2f6ee99c4705a879e37786) · Dec 12, 2026
+- **[Raghav-56/t3code](https://github.com/Raghav-56/t3code)** · Pushed [fix(web): an open edit row no longer repeats the file path its row already shows (#53252)](https://github.com/Raghav-56/t3code/commit/132ca30c4599efcd5331fddbb01e1f4b263fab8c) · Dec 12, 2026
+- **[Raghav-56/RLM-agent](https://github.com/Raghav-56/RLM-agent)** · Pushed [Plain uv run pytest tests; warn that the submodule suite can call paid APIs](https://github.com/Raghav-56/RLM-agent/commit/25b6c2dbd55d85289b03e5d8c1cc5a01d6b691fa) · Dec 11, 2026
+- **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Pushed [Put the boost's old baseline back if ram set is interrupted while saving (S43b)](https://github.com/Raghav-56/laptopctl/commit/2b392112af62a92b11b2e7d4598ce04b6f6f0dd8) · Dec 11, 2026
 - **[Raghav-56/Inference\_server](https://github.com/Raghav-56/Inference_server)** · Pushed [deps: python-multipart 0.0.18 -\> 0.0.31 for Dependabot alerts (#6)](https://github.com/Raghav-56/Inference_server/commit/9fa41680975f0ccf417f90aa77dc25c66a4a2b65) · Dec 12, 2026
 - **[Raghav-56/flexoki-mcp-server](https://github.com/Raghav-56/flexoki-mcp-server)** · Pushed [deps: clear Dependabot alerts (MCP SDK 1.32.2, zod 4) (#18)](https://github.com/Raghav-56/flexoki-mcp-server/commit/faa3816531993d469e5b17697c074627f66e4d9e) · Dec 12, 2026
-- **[Raghav-56/open-sora-serving-gcp](https://github.com/Raghav-56/open-sora-serving-gcp)** · Pushed [deps: black 26.10.1, pymdown-extensions 11.0.1, mkdocs-material 9.7.7 for Dependabot alerts (#7)](https://github.com/Raghav-56/open-sora-serving-gcp/commit/392dc2ea627cb95c46c6d8d4ac9024502aa5899c) · Dec 12, 2026
-- **[Raghav-56/RLM-agent](https://github.com/Raghav-56/RLM-agent)** · Pushed [chore: point rlm at its uv.lock refresh (Raghav-56/rlm#2, 1062dda)](https://github.com/Raghav-56/RLM-agent/commit/2796fe413491bff1f158ebff349ef0bf9cc39aca) · Dec 12, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
