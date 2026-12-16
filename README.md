@@ -129,11 +129,11 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
+- **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Merged [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/Blogs-quartz/pull/17) · Dec 16, 2026
+- **[Raghav-56/quartz\_website](https://github.com/Raghav-56/quartz_website)** · Merged [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/quartz_website/pull/16) · Dec 16, 2026
 - **[Raghav-56/t3code](https://github.com/Raghav-56/t3code)** · Pushed [fix(web): an open edit row no longer repeats the file path its row already shows (#53252)](https://github.com/Raghav-56/t3code/commit/132ca30c4599efcd5331fddbb01e1f4b263fab8c) · Dec 12, 2026
-- **[Raghav-56/RLM-agent](https://github.com/Raghav-56/RLM-agent)** · Pushed [Plain uv run pytest tests; warn that the submodule suite can call paid APIs](https://github.com/Raghav-56/RLM-agent/commit/25b6c2dbd55d85289b03e5d8c1cc5a01d6b691fa) · Dec 11, 2026
-- **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Pushed [Put the boost's old baseline back if ram set is interrupted while saving (S43b)](https://github.com/Raghav-56/laptopctl/commit/2b392112af62a92b11b2e7d4598ce04b6f6f0dd8) · Dec 11, 2026
-- **[Raghav-56/quartz\_website](https://github.com/Raghav-56/quartz_website)** · Opened PR [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/quartz_website/pull/16) · Dec 12, 2026
-- **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Opened PR [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/Blogs-quartz/pull/17) · Dec 12, 2026
+- **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Merged [ram: guard saved caps against later drop-ins and unsaved writes; keep the earlier boost on failed renewal](https://github.com/Raghav-56/laptopctl/pull/3) · Dec 12, 2026
+- **[Raghav-56/open-sora-serving-gcp](https://github.com/Raghav-56/open-sora-serving-gcp)** · Merged [deps: black 26.10.1, pymdown-extensions 11.0.1, mkdocs-material 9.7.7 (Dependabot)](https://github.com/Raghav-56/open-sora-serving-gcp/pull/7) · Dec 12, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
