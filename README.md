@@ -129,11 +129,11 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Merged [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/Blogs-quartz/pull/17) · Dec 16, 2026
+- **[Raghav-56/loom-interiors](https://github.com/Raghav-56/loom-interiors)** · Merged [Add AGENTS.md](https://github.com/Raghav-56/loom-interiors/pull/3) · Dec 17, 2026
+- **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Merged [Add the newsletter post, site config and home page](https://github.com/Raghav-56/Blogs-quartz/pull/18) · Dec 16, 2026
 - **[Raghav-56/quartz\_website](https://github.com/Raghav-56/quartz_website)** · Merged [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/quartz_website/pull/16) · Dec 16, 2026
 - **[Raghav-56/t3code](https://github.com/Raghav-56/t3code)** · Pushed [fix(web): an open edit row no longer repeats the file path its row already shows (#53252)](https://github.com/Raghav-56/t3code/commit/132ca30c4599efcd5331fddbb01e1f4b263fab8c) · Dec 12, 2026
 - **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Merged [ram: guard saved caps against later drop-ins and unsaved writes; keep the earlier boost on failed renewal](https://github.com/Raghav-56/laptopctl/pull/3) · Dec 12, 2026
-- **[Raghav-56/open-sora-serving-gcp](https://github.com/Raghav-56/open-sora-serving-gcp)** · Merged [deps: black 26.10.1, pymdown-extensions 11.0.1, mkdocs-material 9.7.7 (Dependabot)](https://github.com/Raghav-56/open-sora-serving-gcp/pull/7) · Dec 12, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
