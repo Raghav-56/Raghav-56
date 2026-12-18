@@ -118,7 +118,7 @@ Public GitHub data, updated daily. Outside-account work can include organization
 <!-- QUOTE_SECTION:START -->
 ## Thoughts
 
-> "Non-blocking is better than blocking."
+> "Avoid administrative distraction."
 <!-- QUOTE_SECTION:END -->
 
 ## Recently working on
