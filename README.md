@@ -129,10 +129,10 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/loom-interiors](https://github.com/Raghav-56/loom-interiors)** · Merged [Add AGENTS.md](https://github.com/Raghav-56/loom-interiors/pull/3) · Dec 17, 2026
+- **[Raghav-56/fleet-oss](https://github.com/Raghav-56/fleet-oss)** · Merged [Tests: drop 14 unit tests the CLI tests already cover](https://github.com/Raghav-56/fleet-oss/pull/2) · Dec 18, 2026
+- **[Raghav-56/loom-interiors](https://github.com/Raghav-56/loom-interiors)** · Pushed [Add AGENTS.md (#3)](https://github.com/Raghav-56/loom-interiors/commit/d66db3c3fe20d7fb257269b9126b18e1027e869a) · Dec 17, 2026
+- **[Raghav-56/quartz\_website](https://github.com/Raghav-56/quartz_website)** · Pushed [deps: sharp 0.35.6 and lockfile refresh for Dependabot alerts (#16)](https://github.com/Raghav-56/quartz_website/commit/40077846522e6086aa9fc86cf1766abc3f7020bb) · Dec 16, 2026
 - **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Merged [Add the newsletter post, site config and home page](https://github.com/Raghav-56/Blogs-quartz/pull/18) · Dec 16, 2026
-- **[Raghav-56/quartz\_website](https://github.com/Raghav-56/quartz_website)** · Merged [deps: sharp 0.35.6 + lockfile refresh (Dependabot high alerts)](https://github.com/Raghav-56/quartz_website/pull/16) · Dec 16, 2026
-- **[Raghav-56/t3code](https://github.com/Raghav-56/t3code)** · Pushed [fix(web): an open edit row no longer repeats the file path its row already shows (#53252)](https://github.com/Raghav-56/t3code/commit/132ca30c4599efcd5331fddbb01e1f4b263fab8c) · Dec 12, 2026
 - **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Merged [ram: guard saved caps against later drop-ins and unsaved writes; keep the earlier boost on failed renewal](https://github.com/Raghav-56/laptopctl/pull/3) · Dec 12, 2026
 <!--END_SECTION:activity-->
 
