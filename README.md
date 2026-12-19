@@ -129,11 +129,11 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/fleet-oss](https://github.com/Raghav-56/fleet-oss)** · Merged [Tests: drop 14 unit tests the CLI tests already cover](https://github.com/Raghav-56/fleet-oss/pull/2) · Dec 18, 2026
+- **[Raghav-56/load-agents](https://github.com/Raghav-56/load-agents)** · Pushed [agents: link to the real binaries via mise's latest link, not shims (Claude Code's bundled ugrep/bfs)](https://github.com/Raghav-56/load-agents/commit/17852606c0415729efa2919ae01becc3e52d73d0) · Dec 18, 2026
+- **[Raghav-56/load-dotfiles](https://github.com/Raghav-56/load-dotfiles)** · Pushed [bash: path.sh appends mise's shims for non-interactive shells](https://github.com/Raghav-56/load-dotfiles/commit/a516786b13e8ebd23ae50ea131a4a946bbcc4c5c) · Dec 18, 2026
+- **[Raghav-56/fleet-oss](https://github.com/Raghav-56/fleet-oss)** · Pushed [Tests: drop 14 unit tests the CLI tests already cover](https://github.com/Raghav-56/fleet-oss/commit/468f2c376c3978638007ee8ad98b81a12a7f8c26) · Dec 18, 2026
+- **[Raghav-56/load-toolchains](https://github.com/Raghav-56/load-toolchains)** · Merged [Add daily mise tool upgrades](https://github.com/Raghav-56/load-toolchains/pull/1) · Dec 18, 2026
 - **[Raghav-56/loom-interiors](https://github.com/Raghav-56/loom-interiors)** · Pushed [Add AGENTS.md (#3)](https://github.com/Raghav-56/loom-interiors/commit/d66db3c3fe20d7fb257269b9126b18e1027e869a) · Dec 17, 2026
-- **[Raghav-56/quartz\_website](https://github.com/Raghav-56/quartz_website)** · Pushed [deps: sharp 0.35.6 and lockfile refresh for Dependabot alerts (#16)](https://github.com/Raghav-56/quartz_website/commit/40077846522e6086aa9fc86cf1766abc3f7020bb) · Dec 16, 2026
-- **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Merged [Add the newsletter post, site config and home page](https://github.com/Raghav-56/Blogs-quartz/pull/18) · Dec 16, 2026
-- **[Raghav-56/laptopctl](https://github.com/Raghav-56/laptopctl)** · Merged [ram: guard saved caps against later drop-ins and unsaved writes; keep the earlier boost on failed renewal](https://github.com/Raghav-56/laptopctl/pull/3) · Dec 12, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
