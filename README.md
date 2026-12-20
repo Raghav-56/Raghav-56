@@ -129,10 +129,10 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/load-agents](https://github.com/Raghav-56/load-agents)** · Pushed [agents: link to the real binaries via mise's latest link, not shims (Claude Code's bundled ugrep/bfs)](https://github.com/Raghav-56/load-agents/commit/17852606c0415729efa2919ae01becc3e52d73d0) · Dec 18, 2026
-- **[Raghav-56/load-dotfiles](https://github.com/Raghav-56/load-dotfiles)** · Pushed [bash: path.sh appends mise's shims for non-interactive shells](https://github.com/Raghav-56/load-dotfiles/commit/a516786b13e8ebd23ae50ea131a4a946bbcc4c5c) · Dec 18, 2026
+- **[Raghav-56/load-agents](https://github.com/Raghav-56/load-agents)** · Pushed [Linux-only link hook: explicit no-op on Windows](https://github.com/Raghav-56/load-agents/commit/95b8e6b6354c3359b3196ef1609f9152fca043f0) · Dec 18, 2026
+- **[Raghav-56/load-dotfiles](https://github.com/Raghav-56/load-dotfiles)** · Pushed [starship: keep the defaults](https://github.com/Raghav-56/load-dotfiles/commit/03f7dabe1b5ec610eac80c96fa262431cdd80870) · Dec 18, 2026
+- **[Raghav-56/load-toolchains](https://github.com/Raghav-56/load-toolchains)** · Pushed [cli: mise shims on the Windows user PATH; drop stale lock-file notes](https://github.com/Raghav-56/load-toolchains/commit/be1c2c192ad33e2794ab7bb05081c0b0113b46fd) · Dec 18, 2026
 - **[Raghav-56/fleet-oss](https://github.com/Raghav-56/fleet-oss)** · Pushed [Tests: drop 14 unit tests the CLI tests already cover](https://github.com/Raghav-56/fleet-oss/commit/468f2c376c3978638007ee8ad98b81a12a7f8c26) · Dec 18, 2026
-- **[Raghav-56/load-toolchains](https://github.com/Raghav-56/load-toolchains)** · Merged [Add daily mise tool upgrades](https://github.com/Raghav-56/load-toolchains/pull/1) · Dec 18, 2026
 - **[Raghav-56/loom-interiors](https://github.com/Raghav-56/loom-interiors)** · Pushed [Add AGENTS.md (#3)](https://github.com/Raghav-56/loom-interiors/commit/d66db3c3fe20d7fb257269b9126b18e1027e869a) · Dec 17, 2026
 <!--END_SECTION:activity-->
 
