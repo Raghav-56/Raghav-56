@@ -128,11 +128,11 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
+- **[Raghav-56/fleet-oss](https://github.com/Raghav-56/fleet-oss)** · Pushed [Add host setup, Linux bootstrap and route validation](https://github.com/Raghav-56/fleet-oss/commit/2c02777af333597572478eb4497721c0278862eb) · Dec 19, 2026
 - **[Raghav-56/tstack](https://github.com/Raghav-56/tstack)** · Pushed [Simplify loop, PR, and review skills](https://github.com/Raghav-56/tstack/commit/b4260d887cf22bd26617cdf86847138577d46414) · Dec 18, 2026
 - **[Raghav-56/load-toolchains](https://github.com/Raghav-56/load-toolchains)** · Pushed [Verify daily upgrade setup on Linux and Windows](https://github.com/Raghav-56/load-toolchains/commit/888b0df5053f55e2e911bc6e2556348905647acc) · Dec 18, 2026
 - **[Raghav-56/load-agents](https://github.com/Raghav-56/load-agents)** · Pushed [agents: stable ~/.local/bin paths to mise's shims on Linux](https://github.com/Raghav-56/load-agents/commit/939da66a48b05154612ee49f457e48e1ef2f1812) · Dec 18, 2026
 - **[Raghav-56/load-dotfiles](https://github.com/Raghav-56/load-dotfiles)** · Pushed [starship: keep the defaults](https://github.com/Raghav-56/load-dotfiles/commit/03f7dabe1b5ec610eac80c96fa262431cdd80870) · Dec 18, 2026
-- **[Raghav-56/fleet-oss](https://github.com/Raghav-56/fleet-oss)** · Pushed [Tests: drop 14 unit tests the CLI tests already cover](https://github.com/Raghav-56/fleet-oss/commit/468f2c376c3978638007ee8ad98b81a12a7f8c26) · Dec 18, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
