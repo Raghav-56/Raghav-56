@@ -117,7 +117,7 @@ Public GitHub data, updated daily. Outside-account work can include organization
 <!-- QUOTE_SECTION:START -->
 ## Thoughts
 
-> "It's not fully shipped until it's fast."
+> "Keep it logically awesome."
 <!-- QUOTE_SECTION:END -->
 
 ## Recently working on
