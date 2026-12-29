@@ -128,11 +128,11 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/did-it-hear-me](https://github.com/Raghav-56/did-it-hear-me)** · Pushed [Add first results, a harder follow-up and a page with clips](https://github.com/Raghav-56/did-it-hear-me/commit/de3930444dfeb1f096de1e3012852d22ac7ac084) · Dec 25, 2026
+- **[Raghav-56/did-it-hear-me](https://github.com/Raghav-56/did-it-hear-me)** · Pushed [Stop on a missing transcript instead of counting it as empty](https://github.com/Raghav-56/did-it-hear-me/commit/5b64ebba150aff8851356b498b82c1ae7b67c868) · Dec 29, 2026
+- **[Raghav-56/likho](https://github.com/Raghav-56/likho)** · Pushed [Fix the server defects found in review](https://github.com/Raghav-56/likho/commit/4254be70f193a8438c303d983c4a9d8fce9d62bd) · Dec 28, 2026
 - **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Opened PR [Clean up the first post and site links before launch](https://github.com/Raghav-56/Blogs-quartz/pull/20) · Dec 22, 2026
 - **[Raghav-56/fleet-oss](https://github.com/Raghav-56/fleet-oss)** · Pushed [Add host setup, Linux bootstrap and route validation](https://github.com/Raghav-56/fleet-oss/commit/2c02777af333597572478eb4497721c0278862eb) · Dec 19, 2026
 - **[Raghav-56/tstack](https://github.com/Raghav-56/tstack)** · Pushed [Simplify loop, PR, and review skills](https://github.com/Raghav-56/tstack/commit/b4260d887cf22bd26617cdf86847138577d46414) · Dec 18, 2026
-- **[Raghav-56/load-toolchains](https://github.com/Raghav-56/load-toolchains)** · Pushed [Verify daily upgrade setup on Linux and Windows](https://github.com/Raghav-56/load-toolchains/commit/888b0df5053f55e2e911bc6e2556348905647acc) · Dec 18, 2026
 <!--END_SECTION:activity-->
 
 [See all activity on GitHub](https://github.com/Raghav-56)
