@@ -128,7 +128,7 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/kaan](https://github.com/Raghav-56/kaan)** · Pushed [Credit the typefaces, and test that both languages say everything](https://github.com/Raghav-56/kaan/commit/7fa8d7e2c67134bd1386440b3c9f9a6c1894cf3c) · Dec 29, 2026
+- **[Raghav-56/kaan](https://github.com/Raghav-56/kaan)** · Pushed [Add the first run of the held-out accuracy test on the real Sarvam](https://github.com/Raghav-56/kaan/commit/810933ea7f4bb38f87a12551cdc749d59d4aabcb) · Dec 29, 2026
 - **[Raghav-56/likho](https://github.com/Raghav-56/likho)** · Pushed [Fix the server defects found in review](https://github.com/Raghav-56/likho/commit/4254be70f193a8438c303d983c4a9d8fce9d62bd) · Dec 28, 2026
 - **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Opened PR [Clean up the first post and site links before launch](https://github.com/Raghav-56/Blogs-quartz/pull/20) · Dec 22, 2026
 - **[Raghav-56/fleet-oss](https://github.com/Raghav-56/fleet-oss)** · Pushed [Add host setup, Linux bootstrap and route validation](https://github.com/Raghav-56/fleet-oss/commit/2c02777af333597572478eb4497721c0278862eb) · Dec 19, 2026
