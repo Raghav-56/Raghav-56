@@ -128,7 +128,7 @@ Public GitHub data, updated daily. Outside-account work can include organization
 A snapshot of my recent work on GitHub.
 
 <!--START_SECTION:activity-->
-- **[Raghav-56/CLIProxyAPI](https://github.com/Raghav-56/CLIProxyAPI)** · Merged [fix(fork): run the weekly upstream update from oracler](https://github.com/Raghav-56/CLIProxyAPI/pull/8) · Jan 1, 2027
+- **[Raghav-56/CLIProxyAPI](https://github.com/Raghav-56/CLIProxyAPI)** · Pushed [fix(registry): align embedded Codex user agents with client 0.180.0](https://github.com/Raghav-56/CLIProxyAPI/commit/7214614d98d16bc0cdc34555ef04ae0720688a8b) · Jan 1, 2027
 - **[Raghav-56/kaan](https://github.com/Raghav-56/kaan)** · Pushed [Add the first run of the held-out accuracy test on the real Sarvam](https://github.com/Raghav-56/kaan/commit/810933ea7f4bb38f87a12551cdc749d59d4aabcb) · Dec 29, 2026
 - **[Raghav-56/likho](https://github.com/Raghav-56/likho)** · Pushed [Fix the server defects found in review](https://github.com/Raghav-56/likho/commit/4254be70f193a8438c303d983c4a9d8fce9d62bd) · Dec 28, 2026
 - **[Raghav-56/Blogs-quartz](https://github.com/Raghav-56/Blogs-quartz)** · Opened PR [Clean up the first post and site links before launch](https://github.com/Raghav-56/Blogs-quartz/pull/20) · Dec 22, 2026
